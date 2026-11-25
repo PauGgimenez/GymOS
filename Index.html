@@ -109,7 +109,7 @@
           </form>
         </header>
         <main class="contenido-principal">
-          <section id="dashboard">
+          <section id="dashboard" class="active">
             <h2>Panel de Control</h2>
             <p>Accede a las funciones principales de GymOS desde aquí.</p>
 
@@ -128,22 +128,16 @@
                 <p>7</p>
               </article>
             </section>
+            <section id="members">
+            <h2>Miembros</h2>
+            
+            </section>
           </section>
         </main>
       </div>
     </div>
 
-    <script>
-      const links = document.querySelectorAll('.sidebar a[href^="#"]');
-
-      links.forEach((link) => {
-        link.addEventListener("click", (e) => {
-          links.forEach((l) => l.classList.remove("active"));
-
-          link.classList.add("active");
-        });
-      });
-    </script>
-    <script src="js/repaso.js"></script>
+  
+    <script src="js/app.js"></script>
   </body>
 </html>

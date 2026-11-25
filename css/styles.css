@@ -102,3 +102,13 @@ body {
   flex: 1;
   flex-direction: column;
 }
+
+.contenido-principal{
+  section{
+    display: none;
+  }
+
+  section.active{
+    display: block;
+  }
+}
