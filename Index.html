@@ -8,78 +8,34 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
-      rel="stylesheet"
-    />
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet"/>
   </head>
 
   <body>
     <div class="layout-principal">
-      <aside class="sidebar">
+      <aside id="sidebar">
         <nav>
           <ul>
-            <a
-              ><img
-                src="/img/Icono GymOS.png"
-                alt="home"
-                width="65"
-                height="70"
-            /></a>
+            <a><img src="/img/Icono GymOS.png" alt="home" width="65" height="70"/></a>
             <li>
-              <a href="#dashboard" class="active"
-                ><img
-                  src="img/Iconos/Pestaña inico.png"
-                  alt="home"
-                  width="50"
-                  height="50"
-              /></a>
+              <a href="#dashboard" class="active"><img src="img/Iconos/Pestaña inico.png" alt="home" width="50" height="50"/></a>
             </li>
             <li>
-              <a href="#members"
-                ><img
-                  src="img/Iconos/Pestaña Miembros.png"
-                  alt="members"
-                  width="33"
-                  height="33"
-              /></a>
+              <a href="#members"><img src="img/Iconos/Pestaña Miembros.png" alt="members" width="33" height="33"/></a>
             </li>
             <li>
-              <a href="#inventory"
-                ><img
-                  src="img/Iconos/Pestaña Máquinas.png"
-                  alt="inventory"
-                  width="33"
-                  height="33"
-              /></a>
+              <a href="#inventory"><img src="img/Iconos/Pestaña Máquinas.png" alt="inventory" width="33" height="33"/></a>
             </li>
             <li>
-              <a href="#payments"
-                ><img
-                  src="img/Iconos/Pestaña Pagos.png"
-                  alt="payments"
-                  width="33"
-                  height="33"
-              /></a>
+              <a href="#payments"><img src="img/Iconos/Pestaña Pagos.png" alt="payments" width="33" height="33"/></a>
             </li>
             <li>
-              <a href="#classes"
-                ><img
-                  src="img/Iconos/Pestaña calendario.png"
-                  alt="classes"
-                  width="33"
-                  height="33"
-              /></a>
+              <a href="#classes"><img src="img/Iconos/Pestaña calendario.png" alt="classes" width="33" height="33"/></a>
             </li>
           </ul>
           <ul>
             <li>
-              <a href="#configuration" class="configuration"
-                ><img
-                  src="img/Iconos/Usuario.png"
-                  alt="configuration"
-                  width="50"
-                  height="50"
-              /></a>
+              <a href="#configuration" class="configuration"><img src="img/Iconos/Usuario.png" alt="configuration" width="50" height="50"/></a>
             </li>
           </ul>
         </nav>
@@ -96,24 +52,22 @@
               type="text"
               name="q"
               class="search-input"
-              placeholder="Buscar miembro, clase..."
-            /><img
+              placeholder="Buscar miembro, clase..."/><img
               src="img/Iconos/notifications.png"
               alt="classes"
               width="33"
-              height="33"
-            />
+              height="33"/>
             <button type="submit" class="search-button">
               <strong>+ Nuevo miembro</strong>
             </button>
           </form>
         </header>
         <main class="contenido-principal">
-          <section id="dashboard" class="active">
+          <section id="dashboard">
             <h2>Panel de Control</h2>
             <p>Accede a las funciones principales de GymOS desde aquí.</p>
 
-            <section>
+            <div>
               <h3>Resumen</h3>
               <article>
                 <h4>Miembros activos</h4>
@@ -131,8 +85,26 @@
             <section id="members">
             <h2>Miembros</h2>
             
-            </section>
+            </div>
           </section>
+
+          <section id="miembros" hidden>
+            <p>1111111111111111</p>
+
+          </section>
+          <section id="maquinas" hidden>
+            <p>22222222222222222222222</p>
+
+          </section>
+          <section id="pagos" hidden>
+            <p>33333333333333333333</p>
+
+          </section>
+          <section id="calendario" hidden>
+            <p>444444444444444444444</p>
+
+          </section>
+          
         </main>
       </div>
     </div>
