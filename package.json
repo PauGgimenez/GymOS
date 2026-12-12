@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/PauGgimenez/GymOS#readme",
   "devDependencies": {
-    "electron": "^45.4.1"
+    "electron": "^45.7.0"
   }
 }
