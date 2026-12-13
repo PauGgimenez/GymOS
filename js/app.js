@@ -1,5 +1,5 @@
 /* ---------------- NAVEGACIÓN ---------------- */
-const h1Pestaña = document.getElementById("pestaña")
+const h1Pestaña = document.getElementById("pestaña");
 const links = document.querySelectorAll('#sidebar a[href^="#"]');
 const sections = document.querySelectorAll(".contenido-principal section");
 
@@ -20,46 +20,36 @@ links.forEach((link) => {
     const section = document.querySelector(link.getAttribute("href"));
     if (section) {
       section.hidden = false;
-      h1Pestaña.textContent = link.title
+      h1Pestaña.textContent = link.title;
     }
   });
 });
 /* ---------------- SECCIONES  ---------------- */
-const programa = document.getElementById("programa")
-const seccionLogin = document.getElementById("inicio-sesion")
-  
-
+const programa = document.getElementById("programa");
+const seccionLogin = document.getElementById("inicio-sesion");
 
 /* ---------------- FORMULARIO INICIO SESION  ---------------- */
 
-const formularioLogin = document.getElementById("formulario-inicio")
-const campoUsuario = document.getElementById("usuario")
-const campoContrasena = document.getElementById("contrasena")
-const avisoLogin = document.getElementById("aviso-login")
+const formularioLogin = document.getElementById("formulario-inicio");
+const campoUsuario = document.getElementById("usuario");
+const campoContrasena = document.getElementById("contrasena");
+const avisoLogin = document.getElementById("aviso-login");
 
 function inicioSesion(evento) {
   evento.preventDefault();
-  const usuario = campoUsuario.value.trim().toLowerCase()
-  const contrasena = campoContrasena.value
-
+  const usuario = campoUsuario.value.trim().toLowerCase();
+  const contrasena = campoContrasena.value;
 
   if (usuario === "paugg" && contrasena === "1234") {
-    seccionLogin.hidden = true
-    programa.hidden = false
-     avisoLogin.textContent = ""
-    
-    
+    seccionLogin.hidden = true;
+    programa.hidden = false;
+    avisoLogin.textContent = "";
   } else {
-    avisoLogin.textContent = "Usuario o contraseña incorrecto"
-    campoContrasena.value = ""
-  
+    avisoLogin.textContent = "Usuario o contraseña incorrecto";
+    campoContrasena.value = "";
+
     return;
   }
-
-
 }
 
-formularioLogin.addEventListener("submit", (evento) => inicioSesion(evento))
-
-
-
+formularioLogin.addEventListener("submit", (evento) => inicioSesion(evento));
